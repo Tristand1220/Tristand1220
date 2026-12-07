@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Tristan, a frontend developer based out of Atlanta, GA.
+I'm Tristan, a PhD CS student Georgia Tech with a research interest in developing embedded systems and interfaces for nontradtional users.
 
 Most of my development work is spent designing, managing, and reconfiguring web-based user interfaces.
 
